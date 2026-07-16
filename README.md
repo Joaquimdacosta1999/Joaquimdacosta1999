@@ -21,7 +21,7 @@ I am a **Junior Software Developer | Open Source contributor**, **Senior Custome
         <img src="https://em-content.zobj.net/source/microsoft-teams/363/pensive-face_1f614.png" width="28" height="28"> About
       </h2>
       <p>
-        <img src="https://em-content.zobj.net/source/apple/354/man-technologist_1f468-200d-1f4bb.png" width="20" height="20"> I'm a passionate Full Stack Developer and IT Support Specialist from Cape Town, South Africa 🇿🇦.
+        <img src="https://em-content.zobj.net/source/apple/354/man-technologist_1f468-200d-1f4bb.png" width="20" height="20">Welcome to my professional portfolio. I am an IT professional passionate about solving challenges through software development, technical support, and customer service excellence. My journey spans open-source contributions, innovative web projects, and hands-on experience with tools like GitHub, Zendesk, and cloud platforms.
       </p>
       <p>
         <img src="https://em-content.zobj.net/source/microsoft-teams/363/house-with-garden_1f3e1.png" width="20" height="20"> I love building practical and creative projects that solve real-world problems. 🤝 I love collaborating on Open-source projects and open to new entre-level position.
