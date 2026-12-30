@@ -1,59 +1,54 @@
-# Hello there 👋 I'm Joaquim Costa!
+<div align="center">
 
-I am a **Junior Software Developer | Open Source contributor**, **Senior Customer Specialist** and **IT Support Specialist** from Cape Town, South Africa 🇿🇦.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:232F3E,100:FF9900&height=200&section=header&text=Joaquim%20Costa&fontSize=60&fontColor=FFFFFF&desc=Aspiring%20AWS%20Cloud%20Engineer%20%7C%20Cape%20Town%2C%20South%20Africa&descAlignY=65&descSize=18" width="100%"/>
 
-## 🌐 Connect with Me
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF9900&center=true&vCenter=true&width=600&lines=Studying+for+AWS+Certified+Cloud+Practitioner;Building+hands-on+labs+on+the+AWS+Free+Tier;Learning+in+public%2C+one+module+at+a+time" />
 
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@joaquimdacosta1999)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/+27681486307)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaquim-costa-145503187/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joaquimdacosta1999)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/JCosta_Official)
-[![Substack](https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://substack.com/@jcostaofficial)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100085374403509)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Joaquim%20Costa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joaquim-costa-145503187/)
+[![X](https://img.shields.io/badge/X-@JC__Official__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JC__Official_)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaquimdacosta1999@gmail.com)
+
+</div>
 
 ---
 
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <h2>
-        <img src="https://em-content.zobj.net/source/microsoft-teams/363/pensive-face_1f614.png" width="28" height="28"> About
-      </h2>
-      <p>
-        <img src="https://em-content.zobj.net/source/apple/354/man-technologist_1f468-200d-1f4bb.png" width="20" height="20">Welcome to my professional portfolio. I am an IT professional passionate about solving challenges through software development, technical support, and customer service excellence. My journey spans open-source contributions, innovative web projects, and hands-on experience with tools like GitHub, Zendesk, and cloud platforms.
-      </p>
-      <p>
-        <img src="https://em-content.zobj.net/source/microsoft-teams/363/house-with-garden_1f3e1.png" width="20" height="20"> I love building practical and creative projects that solve real-world problems. 🤝 I love collaborating on Open-source projects and open to new entre-level position.
-      </p>
-      <p>
-        <img src="https://em-content.zobj.net/source/microsoft-teams/363/e-mail_1f4e7.png" width="20" height="20"> You can reach me at: <a href="mailto:joaquimdacosta1999@gmail.com">joaquimdacosta1999@gmail.com</a>
-      </p>
-      <p>
-        <a href="https://joaquim-costa-portfolio-95v3.vercel.app/">My Portfolio</a>
-        </p>
-    </td>
-    <td width="50%">
-      <h2>
-        Joaquim's GitHub Stats 📈
-      </h2>
-      <a href="https://github-readme-stats.vercel.app/api?username=Joaquimdacosta1999&show_icons=true&theme=radical">
-        <img src="https://github-readme-stats.vercel.app/api?username=Joaquimdacosta1999&show_icons=true&theme=radical">
-      </a>
-    </td>
-  </tr>
-</table>
+## 👋 About Me
 
----
+I'm a **Senior Customer Support Specialist** at Outsource-X South Africa, where I handle technical support and escalations. I'm now building my path into **cloud engineering on AWS**, learning in public through hands-on labs, study notes and real projects.
 
-## Languagues 🌍
--  Fluent in **English** and **Portuguese**.
+- 🎯 **Goal:** AWS Developer / Cloud Engineer role in Cape Town by 2028
+- 📚 **Currently studying:** AWS Certified Cloud Practitioner (CLF-C02)
+- 🛠️ **Building:** 4 hands-on AWS projects, one per exam domain
+- 🌍 **Languages:** English and Portuguese
 
-## Technical Skills 🚀
-- **Languages:** HTML5, CSS3, JavaScript
-- **Front-End:** React, Tailwind CSS, Responsive Design
-- **Tools & Platforms:** Git, GitHub, npm, VS Code, Webpack, Jira, Intercom, Slack
-- **IT & DevOps:** Hardware & Software Troubleshooting, Network Security, Cloud Computing, Server Administration
-- **CRM Tools:** Salesforce, Microsoft Dynamics 365, Intercom, Jira
-<!-- - **Back-End:** Node.js 
-- **Databases:** MongoDB, PostgreSQL -->
+## ☁️ Certification Roadmap
+
+| # | Certification | Target | Status |
+|---|---|---|---|
+| 1 | AWS Certified Cloud Practitioner (CLF-C02) | Mar 2027 | 🟢 Studying |
+| 2 | AWS Certified AI Practitioner | Jun 2027 | ⚪ Planned |
+| 3 | AWS Certified Developer – Associate | Sep 2027 | ⚪ Planned |
+| 4 | AWS Certified DevOps Engineer – Professional | Dec 2027 | ⚪ Planned |
+| 5 | AWS Certified Generative AI Developer – Professional | Mar 2028 | ⚪ Planned |
+
+## 🚀 Featured Work
+
+| Project | What it is | Status |
+|---|---|---|
+| [AWS Cloud Practitioner Life](https://github.com/Joaquimdacosta1999/AWS-Cloud-Practitioner-Life) | Daily study journal for CLF-C02: module notes, exercises and 4 domain projects | 🟢 Active |
+
+## 🧰 Tools I Work With
+
+<img src="https://skillicons.dev/icons?i=aws,linux,ubuntu,bash,git,github,vscode,md&theme=dark" />
+
+**Learning next:**
+
+<img src="https://skillicons.dev/icons?i=py,docker,githubactions&theme=dark" />
+
+## 📈 Learning Streak
+
+<div align="center">
+<img src="https://streak-stats.demolab.com/?user=Joaquimdacosta1999&theme=dark&ring=FF9900&fire=FF9900&currStreakLabel=FF9900&hide_border=true" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9900,100:232F3E&height=100&section=footer" width="100%"/>
